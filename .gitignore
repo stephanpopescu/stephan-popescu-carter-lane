@@ -8,3 +8,4 @@ public/data/
 .vercel
 .env*.local
 WHITELABEL.md
+.env*
