@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+tsconfig.tsbuildinfo
+next-env.d.ts
+public/data/
+.DS_Store
+.vercel
+.env*.local
+WHITELABEL.md
