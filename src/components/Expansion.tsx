@@ -39,7 +39,7 @@ function Facts() {
     <section className="card" aria-label="Simulated launch scenario" style={{ display: "grid", gap: 6, background: "#FBFAF7" }}>
       <div className="eyebrow">Simulated launch scenario</div>
       <p style={{ margin: 0, fontSize: 14 }}><strong>Fictional scenario:</strong> the Bloor West Village launch is a simulated scenario for a fictional team. It describes no real office, address, opening date or announcement.</p>
-      <p className="muted" style={{ margin: 0, fontSize: 13 }}>Everything else on this page is a simulated launch over synthetic data. The simulated launch starts on 26 October 2026 so the dashboard has results to show. That date is a scenario assumption. Budgets and targets are editable assumptions, not Halden & Rowe plans.</p>
+      <p className="muted" style={{ margin: 0, fontSize: 13 }}>Everything else on this page is a simulated launch over synthetic data. The simulated launch starts on 26 October 2026 so the dashboard has results to show. That date is a scenario assumption. Budgets and targets are editable assumptions, not Carter Lane plans.</p>
     </section>
   );
 }
@@ -122,7 +122,7 @@ function Project({ m, p, onEdit, onCopy, onDelete }: { m: Model; p: LaunchProjec
         </Section>
       </div>
       {find && (
-        <Section title="Simulated scenario: launch against plan" sub="Here is what I would check first. This is a scenario in synthetic data and not a verdict on Halden & Rowe. Demonstration mode: rules engine over synthetic data. No live AI processing.">
+        <Section title="Simulated scenario: launch against plan" sub="Here is what I would check first. This is a scenario in synthetic data and not a verdict on Carter Lane. Demonstration mode: rules engine over synthetic data. No live AI processing.">
           <div style={{ display: "grid", gap: 6 }}>
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}><Pill tone={find.finding.fired ? "amber" : "muted"}>{find.finding.fired ? "Detected in the data" : "Not detected"}</Pill><strong>{find.finding.detail}</strong></div>
             <p style={{ margin: 0, fontSize: 14 }}>Organic search is running ahead of plan with {find.stats.organic} organic leads against {find.stats.planOrganic} planned, while seller leads are {find.stats.sellers} against {find.stats.planSeller} planned. Qualified leads arrive at {find.stats.qualPerWeek.toFixed(1)} a week and the area has {find.stats.slots} accept slots.</p>
@@ -189,7 +189,7 @@ function ProjectForm({ init, m, isNew, onCancel, onSave }: { init: LaunchProject
   return (
     <section className="card" aria-label={isNew ? "New launch project" : "Edit launch project"} style={{ display: "grid", gap: 12 }}>
       <h2>{isNew ? "New launch project" : "Edit launch project"}</h2>
-      <p className="muted" style={{ margin: 0, fontSize: 13 }}>Starts from the Bloor West Village template. All values are editable assumptions and none is a Halden & Rowe plan.</p>
+      <p className="muted" style={{ margin: 0, fontSize: 13 }}>Starts from the Bloor West Village template. All values are editable assumptions and none is a Carter Lane plan.</p>
       <div className="grid-kpi" style={{ alignItems: "end" }}>
         <label style={{ display: "grid", gap: 3, fontSize: 13 }}>Project name<input ref={first} value={p.name} onChange={(e) => set("name", e.target.value)} /></label>
         <label style={{ display: "grid", gap: 3, fontSize: 13 }}>Neighbourhood<select value={p.nb} onChange={(e) => changeNb(Number(e.target.value))}>{NEIGHBOURHOODS.map((n, i) => <option key={n.id} value={i}>{n.name}</option>)}</select></label>

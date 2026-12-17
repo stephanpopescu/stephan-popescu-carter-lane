@@ -43,7 +43,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px 16px", padding: "10px 20px" }}>
           <button ref={menuBtn} className="chip lg-hide" aria-label="Open menu" onClick={() => setOpen(true)} style={{ display: "none" }} id="menu-btn"><Menu size={16} /></button>
           <Link href="/" style={{ textDecoration: "none", color: "var(--color-charcoal)", minWidth: 0 }}>
-            <span style={{ fontFamily: "var(--font-head)", fontSize: 19, fontWeight: 500, letterSpacing: "-0.01em" }}>Halden & Rowe <span style={{ color: "var(--color-bronze-text)" }}>Growth Intelligence</span></span>
+            <span style={{ fontFamily: "var(--font-head)", fontSize: 19, fontWeight: 500, letterSpacing: "-0.01em" }}>Carter Lane <span style={{ color: "var(--color-bronze-text)" }}>Growth Intelligence</span></span>
           </Link>
           <span className="chip" style={{ background: "var(--color-stone)", borderColor: "transparent", fontSize: 12 }}>{DISCLOSURE}</span>
           <span style={{ flex: 1 }} />

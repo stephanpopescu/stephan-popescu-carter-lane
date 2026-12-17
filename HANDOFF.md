@@ -6,7 +6,7 @@ This project is a white-label copy of a finished dashboard. Only the brand layer
 
 ## State
 
-Fictional brand: Halden & Rowe Residential. Magazine: Quarter Lines. Community space: Lantern Hall. The route /approach is kept and titled How this operates. The public facts register is deleted.
+Fictional brand: Carter Lane Real Estate. Magazine: Quarter Lines. Community space: Lantern Hall. The route /approach is kept and titled How this operates. The public facts register is deleted.
 
 ## Gate
 
@@ -14,4 +14,4 @@ Run `npm run leakcheck` after any build. It scans src, generator, tests, public,
 
 ## Not done
 
-Nothing is deployed and there is no remote. Suggested address if published later: stephan-popescu-halden-rowe.vercel.app.
+Nothing is deployed and there is no remote. Suggested address if published later: stephan-popescu-carter-lane.vercel.app.

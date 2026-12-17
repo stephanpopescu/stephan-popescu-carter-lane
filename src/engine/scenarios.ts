@@ -1,5 +1,5 @@
 // Scenario detectors. Each returns the entities where the planted pattern is detectable, with the numbers behind the call.
-// Framed on screen as "simulated scenario, here is what I would check first". Never a verdict on Halden & Rowe.
+// Framed on screen as "simulated scenario, here is what I would check first". Never a verdict on Carter Lane.
 import { AGENTS, CH, CHANNELS, NB, NEIGHBOURHOODS } from "../data/entities.ts";
 import { SCENARIO } from "../config/scenarios.ts";
 import { DAY, CUTOFF, fromIso, monthKey } from "../lib/time.ts";

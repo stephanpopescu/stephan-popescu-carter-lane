@@ -443,7 +443,7 @@ export function simulate(seed = SEED): { all: Dataset; shippedCheck: { warmLeads
   evRows.forEach((e, i) => (e.id = `ev-${String(i + 1).padStart(3, "0")}`));
 
   const all: Dataset = {
-    meta: { seed, asOf: isoDate(CUTOFF - 1), cutoff: CUTOFF, months: histMonths, generatedWith: "halden-rowe generator v1" },
+    meta: { seed, asOf: isoDate(CUTOFF - 1), cutoff: CUTOFF, months: histMonths, generatedWith: "carter-lane generator v1" },
     leads, touches: touchesShipped, campaigns, spend, events: evRows, drops: dropsShipped, pages, pageMonths, searchMonths, keywords, aiPrompts, agencies: genAgencies(root.fork("agencies")),
     crmMonths, segments, dormant, launchPlan,
   };

@@ -239,7 +239,7 @@ function Live() {
       </Section>
       <section className="card" aria-label="Fictional team profile" style={{ display: "grid", gap: 6 }}>
         <div className="eyebrow">Fictional team profile</div>
-        <p style={{ margin: 0, fontSize: 14 }}>Halden &amp; Rowe Residential is a fictional Toronto residential real estate team. Every number on this dashboard is synthetic and illustrative.</p>
+        <p style={{ margin: 0, fontSize: 14 }}>Carter Lane Residential is a fictional Toronto residential real estate team. Every number on this dashboard is synthetic and illustrative.</p>
       </section>
     </div>
   );

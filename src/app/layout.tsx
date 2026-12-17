@@ -11,7 +11,7 @@ import { SimProvider } from "@/components/SimProvider";
 import { Shell } from "@/components/Shell";
 
 export const metadata: Metadata = {
-  title: "Halden & Rowe Growth Intelligence | Portfolio demonstration",
+  title: "Carter Lane Growth Intelligence | Portfolio demonstration",
   icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/favicon.svg` },
   robots: { index: false, follow: false },
   description: "A portfolio demonstration of a growth marketing operating system for a fictional Toronto real estate team. Illustrative demo data.",

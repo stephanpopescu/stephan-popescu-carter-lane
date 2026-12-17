@@ -42,7 +42,7 @@ function Page({ m }: { m: Model }) {
           <header>
             <div className="hero-eyebrow" style={{ color: "var(--color-muted)" }}>Overview / Local Market Growth</div>
             <h1>{top.name} leads the opportunity index at {top.score.toFixed(0)}. <em>Read the commentary before moving budget.</em></h1>
-            <p className="muted" style={{ margin: "10px 0 0", fontSize: 14.5 }}>Where demand exists and where Halden & Rowe could invest to win new clients. Showing {label.toLowerCase()}, all 13 areas. The header neighbourhood filter does not apply here. <span style={{ fontSize: 12.5 }}>Synthetic data.</span></p>
+            <p className="muted" style={{ margin: "10px 0 0", fontSize: 14.5 }}>Where demand exists and where Carter Lane could invest to win new clients. Showing {label.toLowerCase()}, all 13 areas. The header neighbourhood filter does not apply here. <span style={{ fontSize: 12.5 }}>Synthetic data.</span></p>
           </header>
           <ol className="nb-rank" aria-label="Neighbourhoods ranked by opportunity index">
             {order.slice(0, 7).map((o, i) => <li key={o.nb}><button onClick={() => setSel(o.nb)} aria-pressed={sel === o.nb}><span className="rk">{i + 1}</span><span>{o.name}</span><b className="figure">{o.score.toFixed(0)}</b></button></li>)}
@@ -55,7 +55,7 @@ function Page({ m }: { m: Model }) {
       <ScoreCard scores={scores} order={order} weights={weights} onWeights={setWeights} sel={sel} onSel={setSel} />
       <Rankings rows={rows} sel={sel} onSel={setSel} />
       <div id="compare"><Compare rows={rows} scores={scores} a={sel} b={other} onA={setSel} onB={setOther} /></div>
-      <Section title="Opportunity commentary" sub="Each item comes from a rule that runs over the synthetic data. These are simulated scenarios. Each one says what I would check first, and none is a verdict on Halden & Rowe. Demonstration mode: rules engine over synthetic data. No live AI processing.">
+      <Section title="Opportunity commentary" sub="Each item comes from a rule that runs over the synthetic data. These are simulated scenarios. Each one says what I would check first, and none is a verdict on Carter Lane. Demonstration mode: rules engine over synthetic data. No live AI processing.">
         <div className="grid-2">
           {notes.map((n) => (
             <article key={n.id} className="card" style={{ display: "grid", gap: 8, alignContent: "start" }}>

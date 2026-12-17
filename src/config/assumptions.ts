@@ -1,4 +1,4 @@
-// Operating assumptions. All synthetic and configurable. None is a Halden & Rowe figure.
+// Operating assumptions. All synthetic and configurable. None is a Carter Lane figure.
 import { DAY, monthKey } from "../lib/time.ts";
 import { CH, CHANNELS } from "../data/entities.ts";
 

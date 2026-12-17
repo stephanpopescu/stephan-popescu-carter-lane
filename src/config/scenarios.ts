@@ -1,5 +1,5 @@
 // Planted scenarios. Effect sizes live here, the generator applies them, engine/scenarios.ts detects them, tests prove both.
-// Every scenario is shown as "simulated scenario, here is what I would check first". None is a verdict on Halden & Rowe.
+// Every scenario is shown as "simulated scenario, here is what I would check first". None is a verdict on Carter Lane.
 export const SCENARIO = {
   s1_paidSocial: { channel: "paid_social", leadShare: 0.3, bookVsSearch: 0.55 },
   s2_leasideGap: { neighbourhood: "leaside", bookMultiplier: 0.75 },

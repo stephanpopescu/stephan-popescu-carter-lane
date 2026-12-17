@@ -43,7 +43,7 @@ function Page({ m }: { m: Model }) {
   return (
     <div style={{ display: "grid", gap: 16 }}>
       <PageHead photo="shaw" headline={o.medianResponse == null ? "No first responses fall in this period. *Widen the date range to see response times.*" : `Median first response is ${mins(o.medianResponse)} against a ${mins(t.medianResponse)} target. *${o.medianResponse > t.medianResponse ? "Close the gap on the slowest lead sources first." : "Hold the pace and watch the weekend queue."}*`} figures={[{ n: mins(o.medianResponse), l: "Median response", tag: "synthetic" }, { n: pct(h.acceptRate, 1), l: "Agent acceptance" }, { n: fmt(o.signed), l: "Signed clients" }]} title="Lead Conversion Operations" sub={`Every enquiry receives timely, professional attention and a clear next action. Showing ${label.toLowerCase()} to ${isoDate(m.asOf - 1440)}, by the date the lead was received.`} />
-      <div className="muted" style={{ fontSize: 12.5 }}>Targets are illustrative defaults for this demonstration, not Halden & Rowe targets. Edit any of them and every card, scorecard and queue updates.</div>
+      <div className="muted" style={{ fontSize: 12.5 }}>Targets are illustrative defaults for this demonstration, not Carter Lane targets. Edit any of them and every card, scorecard and queue updates.</div>
       <div className="grid-kpi">
         {metrics.map((k) => {
           const ok = k.actual == null ? null : k.better === "down" ? k.actual <= k.target : k.actual >= k.target;
